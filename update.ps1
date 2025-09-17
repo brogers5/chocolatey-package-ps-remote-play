@@ -30,7 +30,7 @@ function global:au_GetLatest {
     $semVerVersion = [version] $softwareVersion
 
     return @{
-        Url64   = "https://remoteplay.dl.playstation.net/remoteplay/module/win/RemotePlayInstaller_$($softwareVersion)_Win32.msi"
+        Url64   = "https://remoteplay.dl.playstation.net/remoteplay/module/win/RemotePlayInstaller_$($softwareVersion)_x64.msi"
         Version = $semVerVersion    #This may change if building a package fix version
     }
 }
