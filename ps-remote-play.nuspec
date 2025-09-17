@@ -3,8 +3,8 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>ps-remote-play</id>
-    <version>8.0.0.14120</version>
-    <packageSourceUrl>https://github.com/brogers5/chocolatey-package-ps-remote-play/tree/v8.0.0.14120</packageSourceUrl>
+    <version>8.5.0.8070</version>
+    <packageSourceUrl>https://github.com/brogers5/chocolatey-package-ps-remote-play/tree/v8.5.0.8070</packageSourceUrl>
     <owners>MANICX100, sublym0nal</owners>
     <title>PS Remote Play</title>
     <authors>Sony Interactive Entertainment Inc.</authors>
